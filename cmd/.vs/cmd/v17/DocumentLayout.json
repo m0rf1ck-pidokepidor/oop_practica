@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xxvan\\Downloads\\cmd-main1\\cmd-main\\cmd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74077B1E-E899-41D3-A0F7-1C4660FAA866}|cmd.vcxproj|C:\\Users\\xxvan\\Downloads\\cmd-main1\\cmd-main\\cmd\\cmd.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{74077B1E-E899-41D3-A0F7-1C4660FAA866}|cmd.vcxproj|solutionrelative:cmd.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "cmd.cpp",
+              "DocumentMoniker": "C:\\Users\\xxvan\\Downloads\\cmd-main1\\cmd-main\\cmd\\cmd.cpp",
+              "RelativeDocumentMoniker": "cmd.cpp",
+              "ToolTip": "C:\\Users\\xxvan\\Downloads\\cmd-main1\\cmd-main\\cmd\\cmd.cpp",
+              "RelativeToolTip": "cmd.cpp",
+              "ViewState": "AgIAAHoBAAAAAAAAAAAAAIcBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-26T23:03:35.485Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
